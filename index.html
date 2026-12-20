@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Başak Makarna | Bulgur Kıvamında, Taş Değirmen Lezzetinde Makarna</title>
+  <meta name="description" content="Başak Makarna: irmikten üretilen penne, rigatoni, burgu ve spagetti çeşitlerini 3D olarak inceleyin. Pişirme ipuçları ve tarifler blogumuzda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8D%9D%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Başak Makarna","url":"https://ornek.com","address":{"@type":"PostalAddress","addressLocality":"Şehir","addressCountry":"TR"}}
+  </script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top">Başak<span>Makarna</span></a>
+  <nav>
+    <a href="#cesitler">Çeşitler</a>
+    <a href="#neden">Neden Başak</a>
+    <a href="#blog">Blog</a>
+    <a href="#iletisim" class="btn-mini">Sipariş</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" id="cesitler">
+    <div class="hero-text">
+      <h1>Makarnayı <br>elinize alın,<br>çevirin, seçin.</h1>
+      <p id="pasta-desc" class="lead"></p>
+      <dl class="facts">
+        <div><dt>Pişme süresi</dt><dd id="pasta-time"></dd></div>
+        <div><dt>En iyi eşleşme</dt><dd id="pasta-sauce"></dd></div>
+      </dl>
+      <button class="btn timer" id="timer" type="button">Pişirme zamanlayıcısını başlat</button>
+    </div>
+
+    <div class="stage" aria-label="3 boyutlu makarna görüntüleyici">
+      <canvas id="pasta-canvas"></canvas>
+      <p class="hint" id="hint">Döndürmek için sürükleyin</p>
+      <h2 class="pasta-name" id="pasta-name"></h2>
+    </div>
+
+    <div class="picker" role="tablist" aria-label="Makarna çeşitleri" id="picker"></div>
+  </section>
+
+  <section class="why" id="neden">
+    <h2>Neden Başak?</h2>
+    <ul>
+      <li><strong>%100 irmik</strong><span>Yüksek proteinli buğdaydan, katkısız.</span></li>
+      <li><strong>Bronz kalıp</strong><span>Pürüzlü yüzey sosu daha iyi tutar.</span></li>
+      <li><strong>Yavaş kurutma</strong><span>Pişince dağılmaz, kıvamını korur.</span></li>
+    </ul>
+  </section>
+
+  <section class="blog" id="blog">
+    <div class="blog-head">
+      <h2>Mutfaktan notlar</h2>
+      <p>Tarifler, pişirme ipuçları ve makarnanın hikâyesi.</p>
+    </div>
+    <div id="blog-list" class="blog-list"></div>
+  </section>
+</main>
+
+<footer class="footer" id="iletisim">
+  <div class="order-text">
+    <h2>Sipariş verin</h2>
+    <p>Çeşidi ve adedi seçin, mesajınız WhatsApp'ta hazır gelsin.</p>
+  </div>
+  <form class="order" id="order">
+    <label>Çeşit <select id="o-tur"></select></label>
+    <label>Koli adedi <input id="o-adet" type="number" min="1" value="1" inputmode="numeric"></label>
+    <label>Adınız <input id="o-ad" type="text" autocomplete="name" placeholder="Ad Soyad"></label>
+    <button class="btn" type="submit">WhatsApp'tan gönder</button>
+  </form>
+  <small>© <span id="yil"></span> Başak Makarna</small>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
